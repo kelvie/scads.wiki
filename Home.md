@@ -1,3 +1,3 @@
 https://github.com/kelvie/scads.wiki.git
 
-![](abc.png)
+![picture](abc.png)
