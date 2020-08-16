@@ -8,9 +8,6 @@
 ## [c-mount-rear-lens-cap.scad](https://github.com/kelvie/scads/blob/master/c-mount-rear-lens-cap.scad)
 ![c-mount-rear-lens-cap](https://github.com/kelvie/scads/wiki/png/c-mount-rear-lens-cap.png)
 
-## [customizable_sanding_stick.scad](https://github.com/kelvie/scads/blob/master/customizable_sanding_stick.scad)
-![customizable_sanding_stick](https://github.com/kelvie/scads/wiki/png/customizable_sanding_stick.png)
-
 ## [kb.scad](https://github.com/kelvie/scads/blob/master/kb.scad)
 ![kb](https://github.com/kelvie/scads/wiki/png/kb.png)
 
@@ -25,9 +22,6 @@
 
 ## [skadis-calipers-holder.scad](https://github.com/kelvie/scads/blob/master/skadis-calipers-holder.scad)
 ![skadis-calipers-holder](https://github.com/kelvie/scads/wiki/png/skadis-calipers-holder.png)
-
-## [skadis-quarter-holder.scad](https://github.com/kelvie/scads/blob/master/skadis-quarter-holder.scad)
-![skadis-quarter-holder](https://github.com/kelvie/scads/wiki/png/skadis-quarter-holder.png)
 
 ## [skadis-square-holder.scad](https://github.com/kelvie/scads/blob/master/skadis-square-holder.scad)
 ![skadis-square-holder](https://github.com/kelvie/scads/wiki/png/skadis-square-holder.png)
