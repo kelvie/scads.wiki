@@ -1,3 +1,3 @@
 https://github.com/kelvie/scads.wiki.git
 
-![picture](abc.png)
+![picture](bolt-holder.png)
