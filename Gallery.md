@@ -20,11 +20,20 @@
 ## [nut-holder-test.scad](https://github.com/kelvie/scads/blob/master/nut-holder-test.scad)
 ![nut-holder-test](https://github.com/kelvie/scads/wiki/png/nut-holder-test.png)
 
+## [power-module-pcb-holder.scad](https://github.com/kelvie/scads/blob/master/power-module-pcb-holder.scad)
+![power-module-pcb-holder](https://github.com/kelvie/scads/wiki/png/power-module-pcb-holder.png)
+
+## [power-module.scad](https://github.com/kelvie/scads/blob/master/power-module.scad)
+![power-module](https://github.com/kelvie/scads/wiki/png/power-module.png)
+
 ## [skadis-calipers-holder.scad](https://github.com/kelvie/scads/blob/master/skadis-calipers-holder.scad)
 ![skadis-calipers-holder](https://github.com/kelvie/scads/wiki/png/skadis-calipers-holder.png)
 
 ## [skadis-square-holder.scad](https://github.com/kelvie/scads/blob/master/skadis-square-holder.scad)
 ![skadis-square-holder](https://github.com/kelvie/scads/wiki/png/skadis-square-holder.png)
+
+## [usb-c-decoy-holder.scad](https://github.com/kelvie/scads/blob/master/usb-c-decoy-holder.scad)
+![usb-c-decoy-holder](https://github.com/kelvie/scads/wiki/png/usb-c-decoy-holder.png)
 
 ## [z-compression-test-blocks.scad](https://github.com/kelvie/scads/blob/master/z-compression-test-blocks.scad)
 ![z-compression-test-blocks](https://github.com/kelvie/scads/wiki/png/z-compression-test-blocks.png)
