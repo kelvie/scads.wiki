@@ -3,3 +3,6 @@
 git add .
 git commit -m "Auto-generated commit"
 
+if ~/go/bin/confirm "All good to go?"; then
+    git push
+fi
