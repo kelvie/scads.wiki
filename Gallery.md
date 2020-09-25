@@ -2,6 +2,9 @@
 ## [power-module.scad](https://github.com/kelvie/scads/blob/master/power-module.scad)
 ![power-module](https://github.com/kelvie/scads/wiki/png/power-module.png)
 
+## [screw-tester.scad](https://github.com/kelvie/scads/blob/master/screw-tester.scad)
+![screw-tester](https://github.com/kelvie/scads/wiki/png/screw-tester.png)
+
 ## [power-module-pcb-holder.scad](https://github.com/kelvie/scads/blob/master/power-module-pcb-holder.scad)
 ![power-module-pcb-holder](https://github.com/kelvie/scads/wiki/png/power-module-pcb-holder.png)
 
