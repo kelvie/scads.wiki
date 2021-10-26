@@ -1,9 +1,27 @@
 # Gallery
-## [terminal-block-cover.scad](https://github.com/kelvie/scads/blob/master/terminal-block-cover.scad)
-![terminal-block-cover](https://github.com/kelvie/scads/wiki/png/terminal-block-cover.png)
+## [usb-ctp2-holder.scad](https://github.com/kelvie/scads/blob/master/usb-ctp2-holder.scad)
+![usb-ctp2-holder](https://github.com/kelvie/scads/wiki/png/usb-ctp2-holder.png)
 
 ## [pp15-cable-connector.scad](https://github.com/kelvie/scads/blob/master/pp15-cable-connector.scad)
 ![pp15-cable-connector](https://github.com/kelvie/scads/wiki/png/pp15-cable-connector.png)
+
+## [rpi-top-cover.scad](https://github.com/kelvie/scads/blob/master/rpi-top-cover.scad)
+![rpi-top-cover](https://github.com/kelvie/scads/wiki/png/rpi-top-cover.png)
+
+## [neokey1x4-holder.scad](https://github.com/kelvie/scads/blob/master/neokey1x4-holder.scad)
+![neokey1x4-holder](https://github.com/kelvie/scads/wiki/png/neokey1x4-holder.png)
+
+## [power-module.scad](https://github.com/kelvie/scads/blob/master/power-module.scad)
+![power-module](https://github.com/kelvie/scads/wiki/png/power-module.png)
+
+## [shower-caddy-plug.scad](https://github.com/kelvie/scads/blob/master/shower-caddy-plug.scad)
+![shower-caddy-plug](https://github.com/kelvie/scads/wiki/png/shower-caddy-plug.png)
+
+## [searzall-hook.scad](https://github.com/kelvie/scads/blob/master/searzall-hook.scad)
+![searzall-hook](https://github.com/kelvie/scads/wiki/png/searzall-hook.png)
+
+## [terminal-block-cover.scad](https://github.com/kelvie/scads/blob/master/terminal-block-cover.scad)
+![terminal-block-cover](https://github.com/kelvie/scads/wiki/png/terminal-block-cover.png)
 
 ## [power-module-pcb-holder.scad](https://github.com/kelvie/scads/blob/master/power-module-pcb-holder.scad)
 ![power-module-pcb-holder](https://github.com/kelvie/scads/wiki/png/power-module-pcb-holder.png)
@@ -16,9 +34,6 @@
 
 ## [anderson-pp15-holder.scad](https://github.com/kelvie/scads/blob/master/anderson-pp15-holder.scad)
 ![anderson-pp15-holder](https://github.com/kelvie/scads/wiki/png/anderson-pp15-holder.png)
-
-## [power-module.scad](https://github.com/kelvie/scads/blob/master/power-module.scad)
-![power-module](https://github.com/kelvie/scads/wiki/png/power-module.png)
 
 ## [screw-tester.scad](https://github.com/kelvie/scads/blob/master/screw-tester.scad)
 ![screw-tester](https://github.com/kelvie/scads/wiki/png/screw-tester.png)
