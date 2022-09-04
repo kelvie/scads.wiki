@@ -1,4 +1,13 @@
 # Gallery
+## [skadis-foldable-hook.scad](https://github.com/kelvie/scads/blob/master/skadis-foldable-hook.scad)
+![skadis-foldable-hook](https://github.com/kelvie/scads/wiki/png/skadis-foldable-hook.png)
+
+## [adafruit-usb-c-breakout-case.scad](https://github.com/kelvie/scads/blob/master/adafruit-usb-c-breakout-case.scad)
+![adafruit-usb-c-breakout-case](https://github.com/kelvie/scads/wiki/png/adafruit-usb-c-breakout-case.png)
+
+## [instax-stand.scad](https://github.com/kelvie/scads/blob/master/instax-stand.scad)
+![instax-stand](https://github.com/kelvie/scads/wiki/png/instax-stand.png)
+
 ## [usb-ctp2-holder.scad](https://github.com/kelvie/scads/blob/master/usb-ctp2-holder.scad)
 ![usb-ctp2-holder](https://github.com/kelvie/scads/wiki/png/usb-ctp2-holder.png)
 
